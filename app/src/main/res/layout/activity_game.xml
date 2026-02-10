@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    activity_game.xml - Game Screen Layout
+
+    The screen is split into two equal halves (left and right) using a
+    horizontal LinearLayout with equal weights. Each half is a FrameLayout
+    that detects touch events independently.
+
+    A thin white divider separates the two sides, and a center overlay
+    message shows game status ("Get Ready!", "TAP NOW!", etc.).
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    tools:context=".GameActivity">
+
+    <!-- Two-panel game area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+
+        <!-- ========== PLAYER 1 (Left Side) ========== -->
+        <FrameLayout
+            android:id="@+id/leftPanel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/player1_bg">
+
+            <!-- Player 1 content (centered vertically) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="16dp">
+
+                <!-- Player label -->
+                <TextView
+                    android:id="@+id/leftLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PLAYER 1"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:letterSpacing="0.1" />
+
+                <!-- Status / reaction time display -->
+                <TextView
+                    android:id="@+id/leftStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Wait..."
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:textAlignment="center"
+                    android:layout_marginTop="20dp" />
+
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ========== CENTER DIVIDER ========== -->
+        <View
+            android:id="@+id/divider"
+            android:layout_width="3dp"
+            android:layout_height="match_parent"
+            android:background="@color/white" />
+
+        <!-- ========== PLAYER 2 (Right Side) ========== -->
+        <FrameLayout
+            android:id="@+id/rightPanel"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/player2_bg">
+
+            <!-- Player 2 content (centered vertically) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="16dp">
+
+                <!-- Player label -->
+                <TextView
+                    android:id="@+id/rightLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="PLAYER 2"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:letterSpacing="0.1" />
+
+                <!-- Status / reaction time display -->
+                <TextView
+                    android:id="@+id/rightStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Wait..."
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/white"
+                    android:textAlignment="center"
+                    android:layout_marginTop="20dp" />
+
+            </LinearLayout>
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- ========== CENTER OVERLAY MESSAGE ========== -->
+    <!--
+        This appears on top of both panels to show game status.
+        The semi-transparent black background ensures readability.
+    -->
+    <TextView
+        android:id="@+id/centerMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:text="Get Ready!"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:background="#99000000"
+        android:padding="20dp"
+        android:elevation="10dp" />
+
+</FrameLayout>

@@ -1,5 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Basic colors -->
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- ===== Game Colors ===== -->
+
+    <!-- Player panel default colors -->
+    <color name="player1_bg">#3949AB</color>       <!-- Indigo - Player 1 -->
+    <color name="player2_bg">#E64A19</color>        <!-- Deep Orange - Player 2 -->
+
+    <!-- Signal color - both panels turn this color when players should tap -->
+    <color name="signal_green">#00C853</color>      <!-- Bright Green -->
+
+    <!-- False start warning -->
+    <color name="false_start_red">#D50000</color>   <!-- Bright Red -->
+
+    <!-- Color shown after a valid tap -->
+    <color name="tapped_color">#FFD600</color>      <!-- Amber/Yellow -->
+
+    <!-- Neutral/waiting color -->
+    <color name="neutral_dark">#455A64</color>      <!-- Blue Grey -->
+
+    <!-- ===== Start Screen Colors ===== -->
+    <color name="main_bg">#0D1B2A</color>           <!-- Very dark navy -->
+    <color name="card_bg">#1B2838</color>           <!-- Dark card background -->
+    <color name="subtitle_color">#B0BEC5</color>    <!-- Light grey text -->
+    <color name="instruction_text">#CFD8DC</color>  <!-- Slightly lighter text -->
+    <color name="divider_color">#37474F</color>     <!-- Subtle divider -->
+
+    <!-- ===== Result Screen Colors ===== -->
+    <color name="result_bg">#0D1B2A</color>         <!-- Same dark navy -->
+    <color name="player1_card_bg">#1A237E</color>   <!-- Dark indigo card -->
+    <color name="player2_card_bg">#BF360C</color>   <!-- Dark orange card -->
+    <color name="winner_gold">#FFD700</color>       <!-- Gold highlight -->
+    <color name="winner_card_bg">#2E7D32</color>    <!-- Green highlight for winner card -->
+    <color name="score_bg">#263238</color>           <!-- Score background -->
 </resources>
